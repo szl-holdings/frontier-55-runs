@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "frontier-55-runs"
+abstract: "GitHub home of the flagship-55 frontier run evidence: protocol-facing public push of the SZLHOLDINGS/frontier-55-runs HF system of record. Fully Python, anonymous-only mirrors, no claims beyond receipts."
+type: software
+authors:
+  - name: "SZL Holdings"
+repository-code: "https://github.com/szl-holdings/frontier-55-runs"
+license: Apache-2.0
